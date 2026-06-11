@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module ex5</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title">ex5</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:d%3A%5Cpec4%5Csrc%5Cexercises%5Cex5.py">d:\pec4\src\exercises\ex5.py</a></td></tr></table>
+    <p><span class="code">Módulo&nbsp;para&nbsp;el&nbsp;Ejercicio&nbsp;5.<br>
+Cálculo&nbsp;de&nbsp;la&nbsp;clasificación&nbsp;global&nbsp;histórica&nbsp;y&nbsp;determinación&nbsp;del&nbsp;ganador&nbsp;histórico.</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="numpy.html">numpy</a><br>
+</td><td class="multicolumn"><a href="pandas.html">pandas</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-add_points"><strong>add_points</strong></a>(data: pd.DataFrame) -&gt; pd.DataFrame</dt><dd><span class="code">Añade&nbsp;las&nbsp;columnas&nbsp;de&nbsp;puntos&nbsp;conseguidos&nbsp;como&nbsp;local&nbsp;y&nbsp;visitante&nbsp;a&nbsp;cada&nbsp;partido.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;dataframe&nbsp;con&nbsp;los&nbsp;datos&nbsp;del&nbsp;dataset<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;dataframe&nbsp;con&nbsp;las&nbsp;nuevas&nbsp;columnas&nbsp;points_home&nbsp;y&nbsp;points_away</span></dd></dl>
+ <dl><dt><a name="-alltime_winner"><strong>alltime_winner</strong></a>(df_total_points: pd.DataFrame) -&gt; str</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;ganador&nbsp;de&nbsp;esta&nbsp;liga&nbsp;historica&nbsp;y&nbsp;acumulada.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;dataframe&nbsp;ordenado&nbsp;con&nbsp;los&nbsp;puntos&nbsp;de&nbsp;los&nbsp;equipos<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;nombre&nbsp;del&nbsp;equipo&nbsp;con&nbsp;mayor&nbsp;puntuacion</span></dd></dl>
+ <dl><dt><a name="-fun_total_points"><strong>fun_total_points</strong></a>(data: pd.DataFrame) -&gt; Tuple[pd.Series, pd.DataFrame]</dt><dd><span class="code">Calcula&nbsp;el&nbsp;total&nbsp;de&nbsp;puntos&nbsp;conseguidos&nbsp;y&nbsp;acumulados&nbsp;por&nbsp;cada&nbsp;equipo&nbsp;desde&nbsp;1995.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;dataframe&nbsp;con&nbsp;las&nbsp;columnas&nbsp;points_home&nbsp;y&nbsp;points_away&nbsp;añadidas<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Tupla&nbsp;con&nbsp;una&nbsp;serie&nbsp;y&nbsp;un&nbsp;dataframe&nbsp;ordenados&nbsp;con&nbsp;los&nbsp;puntos&nbsp;de&nbsp;los&nbsp;equipos</span></dd></dl>
+</td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+    
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>Tuple</strong> = typing.Tuple</td></tr></table>
+</body></html>
