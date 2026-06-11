@@ -1,0 +1,8 @@
+[MASTER]
+ignore=venv,.venv,doc,img,screenshots
+init-hook="import sys, os; sys.path.insert(0, os.path.join(os.getcwd(), 'src'))"
+
+[MESSAGES CONTROL]
+disable=
+    invalid-name,
+    too-many-arguments
